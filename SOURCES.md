@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 91 artwork records and images | The Metropolitan Museum of Art Open Access, via the Met Collection API (collectionapi.metmuseum.org, objects endpoint; search moved to /v1.1 on 2026-10-01) | CC0 1.0. Only objects the API marks `isPublicDomain: true`; the build stops on any other | Nov 26, 2026 |
 | Look prompts, grown-up note, skip summary | Omega Games, written from the images themselves | CC0 1.0 | Nov 26, 2026 |
-| Standards text (3 entries) | National Core Arts Standards, Visual Arts at a Glance PDF (nationalartsstandards.org). "National Coalition for Core Arts Standards (2014) National Core Arts Standards. Rights Administered by the State Education Agency Directors of Arts Education ... all rights reserved." | Quoted for reference only (one code and one sentence each); not CC0 | Nov 26, 2026 |
+| Standards codes (3 entries) | National Core Arts Standards, Visual Arts at a Glance PDF (nationalartsstandards.org). "National Coalition for Core Arts Standards (2014) National Core Arts Standards. Rights Administered by the State Education Agency Directors of Arts Education ... all rights reserved." | Codes only. The standards wording is copyrighted and is not copied into the plan, skills or Library Card (approved by John, Nov 26, 2026) | Nov 26, 2026 |
 | Icon (palette, duotone) | Phosphor Icons | MIT | Nov 26, 2026 |
 
 No third-party credits are shown to families beyond the plain statement that the images are public domain from a museum's open access collection. The "See it bigger" link in each daily message goes to the object's page on the museum's site.

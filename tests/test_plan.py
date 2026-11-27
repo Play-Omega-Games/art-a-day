@@ -68,14 +68,19 @@ check("severity counts match", meta["severity_counts"] == {s: sum(w["content"]["
 check("one work may lack a date, as the Met gives it", sum(not w["date"] for w in works) <= 1)
 check("bands covered by standards", {b for x in works[0]["standards"] for b in x["bands"]} == {"little", "kids", "teens", "family"})
 
-# standards wording against the source PDF text (standards-src is fetched by scripts/check_standards.py)
+# codes only: no copyrighted standards wording in the plan (John, Nov 26, 2026)
+for x in std["codes"]:
+    check("codes only, no standards wording: " + x["code"], set(x) == {"code", "band", "grade", "activity"}, sorted(x))
+# each code against the source PDF text (standards-src is fetched by scripts/check_standards.py)
 src = ROOT / "standards-src" / "va-raw.txt"
 if src.exists():
     flat = " ".join(src.read_text().split())
     for x in std["codes"]:
-        check("standard text found in source: " + x["code"], " ".join(x["text"].split()) in flat, x["text"])
-        if x["code"].startswith("VA:"):
-            check("code found in source: " + x["code"], x["code"] in flat)
+        check("code found in source: " + x["code"], x["code"] in flat)
+    # no sentence of the standards wording appears anywhere in the shipped plan, skills or Page text
+    shipped = " ".join(p.read_text(encoding="utf-8") for p in [ROOT / "plans" / "art-a-day.json", ROOT / "plans" / "standards.json", ROOT / "template-description.md"] + sorted((ROOT / "skills").rglob("*.md")))
+    for phrase in ("Interpret art by identifying", "Perceive and analyze artistic work", "characteristics of form"):
+        check("standards wording not shipped: " + phrase, phrase not in shipped)
 check("standards wording", std["wording"] == "Supports practice toward")
 
 # next shelf

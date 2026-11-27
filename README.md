@@ -22,7 +22,7 @@ A bot loads `plans/art-a-day.json` and `plans/standards.json` from `https://raw.
 - `weeks` (13): `artist`, `nationality`, `born`, `died` (from the museum's record) and the week's seven work ids.
 - `content`: `severity` (none, low, medium, high), `note` (a short note for grown-ups, shown before medium and high pictures) and `skip_summary`. Works seen in the visual review and left out are listed in `meta.excluded_at_review` with the reason.
 - `orders`: `artist_week` (an artist a week) and `mixed` (a different artist each day).
-- `standards`: which National Core Arts Standards code each age band supports practice toward. Goal text is in `plans/standards.json`. Not accredited, and not a replacement for any state requirement.
+- `standards`: which National Core Arts Standards code each age band supports practice toward. The codes, grade levels and activities are in `plans/standards.json`; the copyrighted standards wording is not included. Not accredited, and not a replacement for any state requirement.
 - `meta.next_shelf`: bots suggested for later. A `link` of null means that bot isn't published yet, and the bot leaves it off the card.
 
 ## Files
@@ -30,7 +30,7 @@ A bot loads `plans/art-a-day.json` and `plans/standards.json` from `https://raw.
 - `plans/`: the plan and `standards.json`.
 - `curation/picks.tsv`: the 91 picks by week, with severity and look prompt. `curation/notes.tsv`: grown-up notes and skip summaries. `curation/excluded.tsv`: works left out at review.
 - `scripts/build.py` rebuilds `plans/` from the curation files and the Met Collection API (standard library only). It stops if a work is no longer marked public domain, has no open image, or is credited to a follower.
-- `scripts/check_links.py` checks every link in the plan, skills and README: every image, every object page and every store link. `scripts/check_standards.py` downloads the standards PDF and checks each goal's text word for word (needs `pdftotext`).
+- `scripts/check_links.py` checks every link in the plan, skills and README: every image, every object page and every store link. `scripts/check_standards.py` downloads the standards PDF and checks that each code appears in it (needs `pdftotext`); the PDF is not committed.
 - `scripts/dry_run.py` prints three picture days for a sample setup, following the daily skill's rules.
 - `tests/test_plan.py`: offline checks: counts, orders, credits, images, notes, prompts and tags.
 - `MANIFEST.txt`: every file with its size and SHA-256.

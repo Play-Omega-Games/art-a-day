@@ -117,12 +117,12 @@ def main():
     (ROOT / "plans" / "art-a-day.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False) + "\n")
     std = {"framework": "National Core Arts Standards, Visual Arts (NCCAS, 2014)",
            "source_url": "https://www.nationalartsstandards.org/sites/default/files/Visual%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf",
-           "rights": "National Coalition for Core Arts Standards (2014) National Core Arts Standards. Rights administered by the State Education Agency Directors of Arts Education. Quoted here for reference only.",
+           "rights": "National Coalition for Core Arts Standards (2014) National Core Arts Standards. Rights administered by the State Education Agency Directors of Arts Education. Codes only: the standards wording is copyrighted and is not reproduced here (approved by John, Nov 26, 2026).",
            "wording": "Supports practice toward",
            "codes": [
-               {"code": "VA:Re8.1.Pka", "band": "little", "grade": "Pre K", "text": "Interpret art by identifying and describing subject matter.", "activity": "Finding things in the picture"},
-               {"code": "VA:Re8.1.2a", "band": "kids", "grade": "2nd", "text": "Interpret art by identifying the mood suggested by a work of art and describing relevant subject matter and characteristics of form.", "activity": "Looking, then telling the picture back"},
-               {"code": "Anchor Standard 7", "band": "teens", "grade": "Anchor Standard 7", "text": "Perceive and analyze artistic work", "activity": "A slow look and a question to talk over"},
+               {"code": "VA:Re8.1.Pka", "band": "little", "grade": "Pre K", "activity": "Finding things in the picture"},
+               {"code": "VA:Re8.1.2a", "band": "kids", "grade": "2nd", "activity": "Looking, then telling the picture back"},
+               {"code": "Anchor Standard 7", "band": "teens", "grade": "Anchor Standard 7", "activity": "A slow look and a question to talk over"},
            ]}
     (ROOT / "plans" / "standards.json").write_text(json.dumps(std, indent=1, ensure_ascii=False) + "\n")
     print("works", len(works), "weeks", len(weeks), "severity", sev)

@@ -140,6 +140,6 @@ card = dict(profile=prof,
             seen=[dict(date=x["date"], title=W[x["id"]]["title"], artist=W[x["id"]]["artist"], image=W[x["id"]]["image"]) for x in prof["seen"]],
             skipped=[dict(date=x["date"], title=W[x["id"]]["title"]) for x in prof["skipped"]],
             favorites=[dict(date=x["date"], title=W[x["id"]]["title"], artist=W[x["id"]]["artist"], image=W[x["id"]]["image"]) for x in prof["favorites"]],
-            standards={k: dict(count=v, framework=std["framework"], text=codes[k]["text"], activity=codes[k]["activity"]) for k, v in prof["standards"].items()})
+            standards={k: dict(count=v, framework=std["framework"], activity=codes[k]["activity"]) for k, v in prof["standards"].items()})
 (out_dir / ("library-card-state-%s.json" % scen)).write_text(json.dumps(card, indent=1, ensure_ascii=False) + "\n")
 print("\n".join(out))
