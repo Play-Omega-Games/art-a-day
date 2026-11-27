@@ -1,0 +1,4879 @@
+{
+ "meta": {
+  "name": "Art a Day",
+  "series": "Omega Home Library: Morning Basket",
+  "built": "2026-11-26",
+  "version": 1,
+  "ages": "All ages (family mode always on)",
+  "minutes": 5,
+  "source": "The Metropolitan Museum of Art Open Access (CC0), via the Met Collection API",
+  "source_url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+  "license_note": "Only objects the Met API marks isPublicDomain true. Images and data are CC0. Look prompts and notes by Omega Games, CC0.",
+  "works": 91,
+  "weeks": 13,
+  "severity_counts": {
+   "none": 90,
+   "medium": 1
+  },
+  "excluded_at_review": [
+   {
+    "objectID": 36483,
+    "artist": "Katsushika Hokusai",
+    "title": "New Year's Day at the Ōgiya Brothel, Yoshiwara",
+    "reason": "adult setting"
+   },
+   {
+    "objectID": 36484,
+    "artist": "Katsushika Hokusai",
+    "title": "Rōben Waterfall at Ōyama",
+    "reason": "unclothed bathers"
+   },
+   {
+    "objectID": 438013,
+    "artist": "Pierre-Auguste Renoir",
+    "title": "Reclining Nude",
+    "reason": "nudity"
+   },
+   {
+    "objectID": 459110,
+    "artist": "Pierre-Auguste Renoir",
+    "title": "Young Girl Bathing",
+    "reason": "nudity"
+   },
+   {
+    "objectID": 437439,
+    "artist": "Pierre-Auguste Renoir",
+    "title": "A Young Girl with Daisies",
+    "reason": "partly undressed figure"
+   },
+   {
+    "objectID": 438857,
+    "artist": "Edgar Degas",
+    "title": "Male Nude",
+    "reason": "nudity"
+   },
+   {
+    "objectID": 343628,
+    "artist": "Rembrandt",
+    "title": "Elsje Christiaens Hanging on a Gibbet",
+    "reason": "execution"
+   },
+   {
+    "objectID": 10494,
+    "artist": "Thomas Cole",
+    "title": "The Fountain, No. 1: The Wounded Indian Slaking His Death Thirst",
+    "reason": "death scene"
+   },
+   {
+    "objectID": 435867,
+    "artist": "Paul Cézanne",
+    "title": "Bathers",
+    "reason": "nudity"
+   },
+   {
+    "objectID": 437306,
+    "artist": "Camille Pissarro",
+    "title": "Bather in the Woods",
+    "reason": "nudity"
+   },
+   {
+    "objectID": 12038,
+    "artist": "John Singer Sargent",
+    "title": "The Balcony, Spain [and] Two Nude Bathers Standing on a Wharf",
+    "reason": "nudity"
+   },
+   {
+    "objectID": 12040,
+    "artist": "John Singer Sargent",
+    "title": "Bather, Florida",
+    "reason": "nudity"
+   },
+   {
+    "objectID": 336328,
+    "artist": "Rosa Bonheur",
+    "title": "Bearded, bare-chested male figure, study for \"The Horse Fair\"",
+    "reason": "not needed; figure study"
+   }
+  ],
+  "next_shelf": [
+   {
+    "name": "Poem a Day",
+    "link": "https://x.ai/bot/wtyqNmjwY8PLAoXeB6YQd",
+    "why": "A poem a day, to go with the picture in a morning basket"
+   },
+   {
+    "name": "Story of America",
+    "link": "https://x.ai/bot/xkJs5oOBYvS1yMpIlFvwa",
+    "why": "History read-alouds for ages 6 to 12"
+   }
+  ]
+ },
+ "orders": {
+  "artist_week": [
+   "met-436535",
+   "met-436528",
+   "met-436532",
+   "met-436533",
+   "met-459123",
+   "met-436527",
+   "met-436526",
+   "met-36491",
+   "met-36490",
+   "met-37322",
+   "met-36489",
+   "met-36502",
+   "met-36495",
+   "met-45816",
+   "met-11140",
+   "met-11120",
+   "met-11124",
+   "met-11114",
+   "met-11121",
+   "met-11127",
+   "met-11122",
+   "met-435702",
+   "met-435703",
+   "met-435704",
+   "met-334339",
+   "met-201411",
+   "met-207574",
+   "met-334247",
+   "met-437425",
+   "met-437428",
+   "met-438014",
+   "met-438815",
+   "met-459109",
+   "met-437430",
+   "met-438012",
+   "met-37094",
+   "met-37095",
+   "met-37096",
+   "met-45293",
+   "met-44894",
+   "met-45023",
+   "met-37093",
+   "met-437397",
+   "met-437394",
+   "met-437398",
+   "met-437399",
+   "met-437402",
+   "met-337491",
+   "met-347891",
+   "met-438817",
+   "met-436139",
+   "met-436140",
+   "met-436141",
+   "met-437993",
+   "met-436174",
+   "met-459098",
+   "met-10497",
+   "met-10496",
+   "met-10501",
+   "met-10500",
+   "met-10499",
+   "met-21693",
+   "met-20639",
+   "met-437680",
+   "met-437686",
+   "met-459121",
+   "met-901617",
+   "met-437683",
+   "met-339772",
+   "met-437684",
+   "met-437310",
+   "met-437313",
+   "met-437312",
+   "met-437311",
+   "met-437302",
+   "met-437317",
+   "met-438738",
+   "met-12152",
+   "met-12066",
+   "met-12162",
+   "met-12297",
+   "met-12042",
+   "met-12116",
+   "met-12036",
+   "met-435866",
+   "met-435883",
+   "met-435882",
+   "met-435868",
+   "met-435878",
+   "met-435872",
+   "met-435873"
+  ],
+  "mixed": [
+   "met-436535",
+   "met-36491",
+   "met-11140",
+   "met-435702",
+   "met-437425",
+   "met-37094",
+   "met-437397",
+   "met-438817",
+   "met-10497",
+   "met-437680",
+   "met-437310",
+   "met-12152",
+   "met-435866",
+   "met-436528",
+   "met-36490",
+   "met-11120",
+   "met-435703",
+   "met-437428",
+   "met-37095",
+   "met-437394",
+   "met-436139",
+   "met-10496",
+   "met-437686",
+   "met-437313",
+   "met-12066",
+   "met-435883",
+   "met-436532",
+   "met-37322",
+   "met-11124",
+   "met-435704",
+   "met-438014",
+   "met-37096",
+   "met-437398",
+   "met-436140",
+   "met-10501",
+   "met-459121",
+   "met-437312",
+   "met-12162",
+   "met-435882",
+   "met-436533",
+   "met-36489",
+   "met-11114",
+   "met-334339",
+   "met-438815",
+   "met-45293",
+   "met-437399",
+   "met-436141",
+   "met-10500",
+   "met-901617",
+   "met-437311",
+   "met-12297",
+   "met-435868",
+   "met-459123",
+   "met-36502",
+   "met-11121",
+   "met-201411",
+   "met-459109",
+   "met-44894",
+   "met-437402",
+   "met-437993",
+   "met-10499",
+   "met-437683",
+   "met-437302",
+   "met-12042",
+   "met-435878",
+   "met-436527",
+   "met-36495",
+   "met-11127",
+   "met-207574",
+   "met-437430",
+   "met-45023",
+   "met-337491",
+   "met-436174",
+   "met-21693",
+   "met-339772",
+   "met-437317",
+   "met-12116",
+   "met-435872",
+   "met-436526",
+   "met-45816",
+   "met-11122",
+   "met-334247",
+   "met-438012",
+   "met-37093",
+   "met-347891",
+   "met-459098",
+   "met-20639",
+   "met-437684",
+   "met-438738",
+   "met-12036",
+   "met-435873"
+  ]
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "artist": "Vincent van Gogh",
+   "nationality": "Dutch",
+   "born": "1853",
+   "died": "1890",
+   "works": [
+    "met-436535",
+    "met-436528",
+    "met-436532",
+    "met-436533",
+    "met-459123",
+    "met-436527",
+    "met-436526"
+   ]
+  },
+  {
+   "week": 2,
+   "artist": "Katsushika Hokusai",
+   "nationality": "Japanese",
+   "born": "1760",
+   "died": "1849",
+   "works": [
+    "met-36491",
+    "met-36490",
+    "met-37322",
+    "met-36489",
+    "met-36502",
+    "met-36495",
+    "met-45816"
+   ]
+  },
+  {
+   "week": 3,
+   "artist": "Winslow Homer",
+   "nationality": "American",
+   "born": "1836",
+   "died": "1910",
+   "works": [
+    "met-11140",
+    "met-11120",
+    "met-11124",
+    "met-11114",
+    "met-11121",
+    "met-11127",
+    "met-11122"
+   ]
+  },
+  {
+   "week": 4,
+   "artist": "Rosa Bonheur",
+   "nationality": "French",
+   "born": "1822",
+   "died": "1899",
+   "works": [
+    "met-435702",
+    "met-435703",
+    "met-435704",
+    "met-334339",
+    "met-201411",
+    "met-207574",
+    "met-334247"
+   ]
+  },
+  {
+   "week": 5,
+   "artist": "Auguste Renoir",
+   "nationality": "French",
+   "born": "1841",
+   "died": "1919",
+   "works": [
+    "met-437425",
+    "met-437428",
+    "met-438014",
+    "met-438815",
+    "met-459109",
+    "met-437430",
+    "met-438012"
+   ]
+  },
+  {
+   "week": 6,
+   "artist": "Utagawa Hiroshige",
+   "nationality": "Japanese",
+   "born": "1797",
+   "died": "1858",
+   "works": [
+    "met-37094",
+    "met-37095",
+    "met-37096",
+    "met-45293",
+    "met-44894",
+    "met-45023",
+    "met-37093"
+   ]
+  },
+  {
+   "week": 7,
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "nationality": "Dutch",
+   "born": "1606",
+   "died": "1669",
+   "works": [
+    "met-437397",
+    "met-437394",
+    "met-437398",
+    "met-437399",
+    "met-437402",
+    "met-337491",
+    "met-347891"
+   ]
+  },
+  {
+   "week": 8,
+   "artist": "Edgar Degas",
+   "nationality": "French",
+   "born": "1834",
+   "died": "1917",
+   "works": [
+    "met-438817",
+    "met-436139",
+    "met-436140",
+    "met-436141",
+    "met-437993",
+    "met-436174",
+    "met-459098"
+   ]
+  },
+  {
+   "week": 9,
+   "artist": "Thomas Cole",
+   "nationality": "American",
+   "born": "1801",
+   "died": "1848",
+   "works": [
+    "met-10497",
+    "met-10496",
+    "met-10501",
+    "met-10500",
+    "met-10499",
+    "met-21693",
+    "met-20639"
+   ]
+  },
+  {
+   "week": 10,
+   "artist": "Alfred Sisley",
+   "nationality": "British",
+   "born": "1839",
+   "died": "1899",
+   "works": [
+    "met-437680",
+    "met-437686",
+    "met-459121",
+    "met-901617",
+    "met-437683",
+    "met-339772",
+    "met-437684"
+   ]
+  },
+  {
+   "week": 11,
+   "artist": "Camille Pissarro",
+   "nationality": "French",
+   "born": "1830",
+   "died": "1903",
+   "works": [
+    "met-437310",
+    "met-437313",
+    "met-437312",
+    "met-437311",
+    "met-437302",
+    "met-437317",
+    "met-438738"
+   ]
+  },
+  {
+   "week": 12,
+   "artist": "John Singer Sargent",
+   "nationality": "American",
+   "born": "1856",
+   "died": "1925",
+   "works": [
+    "met-12152",
+    "met-12066",
+    "met-12162",
+    "met-12297",
+    "met-12042",
+    "met-12116",
+    "met-12036"
+   ]
+  },
+  {
+   "week": 13,
+   "artist": "Paul Cézanne",
+   "nationality": "French",
+   "born": "1839",
+   "died": "1906",
+   "works": [
+    "met-435866",
+    "met-435883",
+    "met-435882",
+    "met-435868",
+    "met-435878",
+    "met-435872",
+    "met-435873"
+   ]
+  }
+ ],
+ "works": [
+  {
+   "id": "met-436535",
+   "day": 1,
+   "week": 1,
+   "day_of_week": 1,
+   "title": "Wheat Field with Cypresses",
+   "short_title": "Wheat Field with Cypresses",
+   "artist": "Vincent van Gogh",
+   "artist_prefix": "",
+   "date": "1889",
+   "medium": "Oil on canvas",
+   "dimensions": "28 13/16 × 36 3/4 in. (73.2 × 93.4 cm)",
+   "classification": "Paintings",
+   "credit_line": "Purchase, The Annenberg Foundation Gift, 1993",
+   "accession": "1993.132",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436535",
+   "look": "Find the dark green tree that reaches up toward the swirly clouds.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436528",
+   "day": 2,
+   "week": 1,
+   "day_of_week": 2,
+   "title": "Irises",
+   "short_title": "Irises",
+   "artist": "Vincent van Gogh",
+   "artist_prefix": "",
+   "date": "1890",
+   "medium": "Oil on canvas",
+   "dimensions": "29 x 36 1/4 in. (73.7 x 92.1 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Adele R. Levy, 1958",
+   "accession": "58.187",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP346474.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436528",
+   "look": "Count the purple flowers you can find. Do any of them droop over the edge?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436532",
+   "day": 3,
+   "week": 1,
+   "day_of_week": 3,
+   "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+   "short_title": "Self-Portrait with a Straw Hat",
+   "artist": "Vincent van Gogh",
+   "artist_prefix": "",
+   "date": "1887",
+   "medium": "Oil on canvas",
+   "dimensions": "16 x 12 1/2 in. (40.6 x 31.8 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Miss Adelaide Milton de Groot (1876-1967), 1967",
+   "accession": "67.187.70a",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1502_cropped2.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436532",
+   "look": "Look at the hat. What colors did the artist use to make it look sunny?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436533",
+   "day": 4,
+   "week": 1,
+   "day_of_week": 4,
+   "title": "Shoes",
+   "short_title": "Shoes",
+   "artist": "Vincent van Gogh",
+   "artist_prefix": "",
+   "date": "1888",
+   "medium": "Oil on canvas",
+   "dimensions": "18 × 21 3/4 in. (45.7 × 55.2 cm)",
+   "classification": "Paintings",
+   "credit_line": "Purchase, The Annenberg Foundation Gift, 1992",
+   "accession": "1992.374",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1947.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1947.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436533",
+   "look": "Look at the pair of shoes. Are they new, or have they walked a long way?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-459123",
+   "day": 5,
+   "week": 1,
+   "day_of_week": 5,
+   "title": "Madame Roulin and Her Baby",
+   "short_title": "Madame Roulin and Her Baby",
+   "artist": "Vincent van Gogh",
+   "artist_prefix": "",
+   "date": "1888",
+   "medium": "Oil on canvas",
+   "dimensions": "25 × 20 in. (63.5 × 50.8 cm)\r\nFramed: 37 3/8 × 32 in. (94.9 × 81.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.231",
+   "image": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3154.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/rl/original/DT3154.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/459123",
+   "look": "Find the baby's hands, and then find the grown-up's hands holding the baby.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436527",
+   "day": 6,
+   "week": 1,
+   "day_of_week": 6,
+   "title": "The Flowering Orchard",
+   "short_title": "The Flowering Orchard",
+   "artist": "Vincent van Gogh",
+   "artist_prefix": "",
+   "date": "1888",
+   "medium": "Oil on canvas",
+   "dimensions": "28 1/2 x 21 in. (72.4 x 53.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "The Mr. and Mrs. Henry Ittleson Jr. Purchase Fund, 1956",
+   "accession": "56.13",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-045.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-045.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436527",
+   "look": "Find the tree covered in pale blossoms. What season do you think it is?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436526",
+   "day": 7,
+   "week": 1,
+   "day_of_week": 7,
+   "title": "First Steps, after Millet",
+   "short_title": "First Steps, after Millet",
+   "artist": "Vincent van Gogh",
+   "artist_prefix": "",
+   "date": "1890",
+   "medium": "Oil on canvas",
+   "dimensions": "28 1/2 x 35 7/8 in. (72.4 x 91.1 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of George N. and Helen M. Richard, 1964",
+   "accession": "64.165.2",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP124808.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP124808.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436526",
+   "look": "Find the little child taking steps. Who is waiting with open arms?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-36491",
+   "day": 8,
+   "week": 2,
+   "day_of_week": 1,
+   "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+   "short_title": "Under the Wave off Kanagawa",
+   "artist": "Katsushika Hokusai",
+   "artist_prefix": "",
+   "date": "ca. 1830–32",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "9 5/8 x 14 1/16 in. (24.4 x 35.7 cm)",
+   "classification": "Prints",
+   "credit_line": "Rogers Fund, 1914",
+   "accession": "JP10",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP141063.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP141063.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/36491",
+   "look": "Find the small mountain far away. Now find the boats in the big wave.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-36490",
+   "day": 9,
+   "week": 2,
+   "day_of_week": 2,
+   "title": "South Wind, Clear Sky (Gaifū kaisei), also known as Red Fuji, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+   "short_title": "South Wind, Clear Sky",
+   "artist": "Katsushika Hokusai",
+   "artist_prefix": "",
+   "date": "ca. 1830–32",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "9 5/8 x 14 in. (24.4 x 35.6 cm)",
+   "classification": "Prints",
+   "credit_line": "Rogers Fund, 1914",
+   "accession": "JP9",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP141062.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP141062.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/36490",
+   "look": "What color is the mountain? Look at the little white clouds in the sky.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-37322",
+   "day": 10,
+   "week": 2,
+   "day_of_week": 3,
+   "title": "The Waterwheel at Onden (Onden no suisha), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+   "short_title": "The Waterwheel at Onden",
+   "artist": "Katsushika Hokusai",
+   "artist_prefix": "",
+   "date": "ca. 1830–32",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "H. 10 in. (25.4 cm); W. 14 7/8 in. (37.8 cm)",
+   "classification": "Prints",
+   "credit_line": "Rogers Fund, 1922",
+   "accession": "JP1336",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP141021.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP141021.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/37322",
+   "look": "Find the big wooden wheel. What do you think turns it?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-36489",
+   "day": 11,
+   "week": 2,
+   "day_of_week": 4,
+   "title": "Kintai Bridge in Suō Province (Suō no kuni Kintaibashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meikyō kiran)",
+   "short_title": "Kintai Bridge in Suō Province",
+   "artist": "Katsushika Hokusai",
+   "artist_prefix": "",
+   "date": "1827–30",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "10 7/32 x 15 7/32 in. (26.0 x 38.7 cm)",
+   "classification": "Prints",
+   "credit_line": "Rogers Fund, 1914",
+   "accession": "JP8",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP141228.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP141228.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/36489",
+   "look": "Count the arches of the long bridge. Can you find people crossing it?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-36502",
+   "day": 12,
+   "week": 2,
+   "day_of_week": 5,
+   "title": "At Sea off Kazusa (Kazusa no kairo), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+   "short_title": "At Sea off Kazusa",
+   "artist": "Katsushika Hokusai",
+   "artist_prefix": "",
+   "date": "ca. 1830–32",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "10 3/32 x 14 3/4 in. (25.6 x 37.5 cm)",
+   "classification": "Prints",
+   "credit_line": "Rogers Fund, 1914",
+   "accession": "JP21",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP140984.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP140984.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/36502",
+   "look": "Find the ship's sails. Can you spot the mountain peeking out far away?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-36495",
+   "day": 13,
+   "week": 2,
+   "day_of_week": 6,
+   "title": "Reflection in Lake at Misaka in Kai Province (Kōshū Misaka suimen), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+   "short_title": "Reflection in Lake at Misaka in Kai Province",
+   "artist": "Katsushika Hokusai",
+   "artist_prefix": "",
+   "date": "ca. 1830–32",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "9 4/5 x 14 9/16 in. (24.9 x 37.0 cm)",
+   "classification": "Prints",
+   "credit_line": "Rogers Fund, 1914",
+   "accession": "JP14",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP140993.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP140993.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/36495",
+   "look": "Look at the lake. Can you find the mountain a second time, upside down in the water?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-45816",
+   "day": 14,
+   "week": 2,
+   "day_of_week": 7,
+   "title": "Gamecocks",
+   "short_title": "Gamecocks",
+   "artist": "Katsushika Hokusai",
+   "artist_prefix": "",
+   "date": "dated 1838",
+   "medium": "Hanging scroll; ink and color on silk",
+   "dimensions": "Image: 21 3/4 × 33 7/16 in. (55.3 × 85 cm)\r\nOverall with mounting: 59 7/16 × 40 3/16 in. (151 × 102 cm)\r\nOverall with knobs: 59 7/16 × 63 3/8 in. (151 × 160.9 cm)",
+   "classification": "Paintings",
+   "credit_line": "Charles Stewart Smith Collection, Gift of Mrs. Charles Stewart Smith, Charles Stewart Smith Jr., and Howard Caswell Smith, in memory of Charles Stewart Smith, 1914",
+   "accession": "14.76.56",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP279646.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP279646.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/45816",
+   "look": "Find the two roosters. How are they the same, and how are they different?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-11140",
+   "day": 15,
+   "week": 3,
+   "day_of_week": 1,
+   "title": "Snap the Whip",
+   "short_title": "Snap the Whip",
+   "artist": "Winslow Homer",
+   "artist_prefix": "",
+   "date": "1872",
+   "medium": "Oil on canvas",
+   "dimensions": "12 x 20 in. (30.5 x 50.8 cm)\r\nFramed: 24 x 32 x 5 in. (61 x 81.3 x 12.7 cm)",
+   "classification": "",
+   "credit_line": "Gift of Christian A. Zabriskie, 1950",
+   "accession": "50.41",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-20820-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP-20820-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/11140",
+   "look": "Count the children holding hands. What game do you think they are playing?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-11120",
+   "day": 16,
+   "week": 3,
+   "day_of_week": 2,
+   "title": "Fishing Boats, Key West",
+   "short_title": "Fishing Boats, Key West",
+   "artist": "Winslow Homer",
+   "artist_prefix": "",
+   "date": "1903",
+   "medium": "Watercolor and graphite on off-white wove paper",
+   "dimensions": "13 15/16 x 21 3/4 in. (35.4 x 55.2 cm)\r\nFramed: 24 1/2 x 30 1/2 in. (62.2 x 77.5 cm)",
+   "classification": "",
+   "credit_line": "Amelia B. Lazarus Fund, 1910",
+   "accession": "10.228.1",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP119111.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP119111.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/11120",
+   "look": "Find the white sails. Do the boats look like they are moving or resting?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-11124",
+   "day": 17,
+   "week": 3,
+   "day_of_week": 3,
+   "title": "Hurricane, Bahamas",
+   "short_title": "Hurricane, Bahamas",
+   "artist": "Winslow Homer",
+   "artist_prefix": "",
+   "date": "1898",
+   "medium": "Watercolor and graphite on off-white wove paper",
+   "dimensions": "14 7/16 x 21 1/16 in. (36.7 x 53.5 cm)\r\nFramed: 24 1/2 x 30 1/2 in. (62.2 x 77.5 cm)",
+   "classification": "",
+   "credit_line": "Amelia B. Lazarus Fund, 1910",
+   "accession": "10.228.7",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-17779-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP-17779-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/11124",
+   "look": "Look at the palm trees. Which way is the wind blowing?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-11114",
+   "day": 18,
+   "week": 3,
+   "day_of_week": 4,
+   "title": "Channel Bass",
+   "short_title": "Channel Bass",
+   "artist": "Winslow Homer",
+   "artist_prefix": "",
+   "date": "1904",
+   "medium": "Watercolor and graphite on white wove paper",
+   "dimensions": "11 1/4 x 19 3/8 in. (28.6 x 49.2 cm)\r\nFramed: 24 1/2 x 30 1/2 in. (62.2 x 77.5 cm)",
+   "classification": "",
+   "credit_line": "George A. Hearn Fund, 1952",
+   "accession": "52.155",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21453-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP-21453-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/11114",
+   "look": "Find the fish. What colors are its scales and its fins?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-11121",
+   "day": 19,
+   "week": 3,
+   "day_of_week": 5,
+   "title": "Flower Garden and Bungalow, Bermuda",
+   "short_title": "Flower Garden and Bungalow, Bermuda",
+   "artist": "Winslow Homer",
+   "artist_prefix": "",
+   "date": "1899",
+   "medium": "Watercolor and graphite on off-white wove paper",
+   "dimensions": "13 15/16 x 20 15/16 in. (35.4 x 53.2 cm)\r\nFramed: 24 1/2 x 30 1/2 in. (62.2 x 77.5 cm)",
+   "classification": "",
+   "credit_line": "Amelia B. Lazarus Fund, 1910",
+   "accession": "10.228.10",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21451-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP-21451-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/11121",
+   "look": "Find the flowers in front of the white house. Which color do you see most?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-11127",
+   "day": 20,
+   "week": 3,
+   "day_of_week": 6,
+   "title": "Moonlight, Wood Island Light",
+   "short_title": "Moonlight, Wood Island Light",
+   "artist": "Winslow Homer",
+   "artist_prefix": "",
+   "date": "1894",
+   "medium": "Oil on canvas",
+   "dimensions": "30 3/4 x 40 1/4 in. (78.1 x 102.2 cm)",
+   "classification": "",
+   "credit_line": "Gift of George A. Hearn, in memory of Arthur Hoppock Hearn, 1911",
+   "accession": "11.116.2",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP232469.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP232469.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/11127",
+   "look": "Look for the light on the water. Where is the brightest spot?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-11122",
+   "day": 21,
+   "week": 3,
+   "day_of_week": 7,
+   "title": "The Gulf Stream",
+   "short_title": "The Gulf Stream",
+   "artist": "Winslow Homer",
+   "artist_prefix": "",
+   "date": "1899; reworked by 1906",
+   "medium": "Oil on canvas",
+   "dimensions": "28 1/8 x 49 1/8 in. (71.4 x 124.8 cm)\r\nFramed: 42 5/16 x 62 11/16 x 5 7/8 in. (107.5 x 159.3 x 15 cm)",
+   "classification": "",
+   "credit_line": "Catharine Lorillard Wolfe Collection, Wolfe Fund, 1906",
+   "accession": "06.1234",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-20821-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP-20821-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/11122",
+   "look": "Find the small boat. What is the weather doing out on the sea?",
+   "minutes": 5,
+   "content": {
+    "severity": "medium",
+    "note": "A man is alone in a broken boat on rough water, with sharks swimming around it and a waterspout in the distance. Some children may find it worrying.",
+    "skip_summary": "A sailor in a small damaged boat on a stormy sea."
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435702",
+   "day": 22,
+   "week": 4,
+   "day_of_week": 1,
+   "title": "The Horse Fair",
+   "short_title": "The Horse Fair",
+   "artist": "Rosa Bonheur",
+   "artist_prefix": "",
+   "date": "1852–55",
+   "medium": "Oil on canvas",
+   "dimensions": "96 1/4 x 199 1/2 in. (244.5 x 506.7 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Cornelius Vanderbilt, 1887",
+   "accession": "87.25",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23550-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-23550-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435702",
+   "look": "Count the horses you can see. Which one is your favorite?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435703",
+   "day": 23,
+   "week": 4,
+   "day_of_week": 2,
+   "title": "Weaning the Calves",
+   "short_title": "Weaning the Calves",
+   "artist": "Rosa Bonheur",
+   "artist_prefix": "",
+   "date": "1879",
+   "medium": "Oil on canvas",
+   "dimensions": "25 5/8 x 32 in. (65.1 x 81.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "Catharine Lorillard Wolfe Collection, Bequest of Catharine Lorillard Wolfe, 1887",
+   "accession": "87.15.109",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT2579.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT2579.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435703",
+   "look": "Find the calves. Are they walking together or one by one?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435704",
+   "day": 24,
+   "week": 4,
+   "day_of_week": 3,
+   "title": "A Limier Briquet Hound",
+   "short_title": "A Limier Briquet Hound",
+   "artist": "Rosa Bonheur",
+   "artist_prefix": "",
+   "date": "ca. 1856",
+   "medium": "Oil on canvas",
+   "dimensions": "14 1/2 x 18 in. (36.8 x 45.7 cm)",
+   "classification": "Paintings",
+   "credit_line": "Catharine Lorillard Wolfe Collection, Bequest of Catharine Lorillard Wolfe, 1887",
+   "accession": "87.15.77",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP123961.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP123961.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435704",
+   "look": "Look at the dog's ears and spots. Is the dog standing still or about to move?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-334339",
+   "day": 25,
+   "week": 4,
+   "day_of_week": 4,
+   "title": "Study for \"The Horse Fair\"",
+   "short_title": "Study for \"The Horse Fair\"",
+   "artist": "Rosa Bonheur",
+   "artist_prefix": "",
+   "date": "19th century",
+   "medium": "Black chalk, brush and gray wash, heightened with white",
+   "dimensions": "Sheet: 5 3/8 x 13 1/4 in. (13.7 x 33.7cm)",
+   "classification": "Drawings",
+   "credit_line": "Bequest of Edith H. Proskauer, 1975",
+   "accession": "1975.319.2",
+   "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805217.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/dp/original/DP805217.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/334339",
+   "look": "This is a drawing for a bigger painting. Find the horses running.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-201411",
+   "day": 26,
+   "week": 4,
+   "day_of_week": 5,
+   "title": "Walking Bull",
+   "short_title": "Walking Bull",
+   "artist": "Rosa Bonheur",
+   "artist_prefix": "",
+   "date": "modeled 1846",
+   "medium": "Bronze",
+   "dimensions": "Overall: 6 7/8 × 12 7/16 × 4 3/8 in. (17.5 × 31.6 × 11.1 cm)",
+   "classification": "Sculpture-Bronze",
+   "credit_line": "Gift of the Estate of Mrs. Edward Robinson, 1952",
+   "accession": "52.126.1",
+   "image": "https://images.metmuseum.org/CRDImages/es/web-large/154142.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/es/original/154142.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/201411",
+   "look": "This is a small statue made of bronze. Look at the bull's legs. Is it walking or standing?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-207574",
+   "day": 27,
+   "week": 4,
+   "day_of_week": 6,
+   "title": "Shorn Ewe (Brebis Tondue)",
+   "short_title": "Shorn Ewe",
+   "artist": "Rosa Bonheur",
+   "artist_prefix": "",
+   "date": "modeled ca. 1842, cast probably before 1891",
+   "medium": "Bronze",
+   "dimensions": "Overall: 5 3/4 × 8 1/2 × 4 in. (14.6 × 21.6 × 10.2 cm)",
+   "classification": "Sculpture-Bronze",
+   "credit_line": "Gift of Jean G. Wales, 1986",
+   "accession": "1986.256",
+   "image": "https://images.metmuseum.org/CRDImages/es/web-large/ES3316.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/es/original/ES3316.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/207574",
+   "look": "This sheep is a bronze statue too. What is the sheep doing with its head?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-334247",
+   "day": 28,
+   "week": 4,
+   "day_of_week": 7,
+   "title": "Landscape with Cattle",
+   "short_title": "Landscape with Cattle",
+   "artist": "Rosa Bonheur",
+   "artist_prefix": "",
+   "date": "",
+   "medium": "Graphite on blue paper faded to gray",
+   "dimensions": "Sheet: 9 1/8 x 10 3/16 in. (23.1 x 25.8cm)",
+   "classification": "Drawings",
+   "credit_line": "Gift of Helen Wormaer, 1963",
+   "accession": "63.145",
+   "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805218.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/dp/original/DP805218.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/334247",
+   "look": "Look closely at this faint drawing. Can you find the cattle?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437425",
+   "day": 29,
+   "week": 5,
+   "day_of_week": 1,
+   "title": "Marguerite-Thérèse (Margot) Berard (1874–1956)",
+   "short_title": "Marguerite-Thérèse Berard",
+   "artist": "Auguste Renoir",
+   "artist_prefix": "",
+   "date": "1879",
+   "medium": "Oil on canvas",
+   "dimensions": "16 1/8 x 12 3/4 in. (41 x 32.4 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Stephen C. Clark, 1960",
+   "accession": "61.101.15",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1489.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1489.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437425",
+   "look": "Look at the girl's face and hair. What do you think she is thinking about?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437428",
+   "day": 30,
+   "week": 5,
+   "day_of_week": 2,
+   "title": "Still Life with Peaches and Grapes",
+   "short_title": "Still Life with Peaches and Grapes",
+   "artist": "Auguste Renoir",
+   "artist_prefix": "",
+   "date": "1881",
+   "medium": "Oil on canvas",
+   "dimensions": "21 1/4 x 25 5/8 in. (54 x 65.1 cm)",
+   "classification": "Paintings",
+   "credit_line": "The Mr. and Mrs. Henry Ittleson Jr. Purchase Fund, 1956",
+   "accession": "56.218",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23203-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-23203-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437428",
+   "look": "Count the peaches. What other fruit can you find next to the bowl?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-438014",
+   "day": 31,
+   "week": 5,
+   "day_of_week": 3,
+   "title": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
+   "short_title": "The Daughters of Catulle Mendès, Huguette, Claudine, and Helyonne",
+   "artist": "Auguste Renoir",
+   "artist_prefix": "",
+   "date": "1888",
+   "medium": "Oil on canvas",
+   "dimensions": "63 3/4 x 51 1/8 in. (161.9 x 129.9 cm)",
+   "classification": "Paintings",
+   "credit_line": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1998, Bequest of Walter H. Annenberg, 2002",
+   "accession": "1998.325.3",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1879.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1879.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/438014",
+   "look": "Count the girls. What is one of them doing at the piano?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-438815",
+   "day": 32,
+   "week": 5,
+   "day_of_week": 4,
+   "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
+   "short_title": "Madame Georges Charpentier and Her Children, Georgette-Berthe and Paul-Emile-Charles",
+   "artist": "Auguste Renoir",
+   "artist_prefix": "",
+   "date": "1878",
+   "medium": "Oil on canvas",
+   "dimensions": "60 1/2 x 74 7/8 in. (153.7 x 190.2 cm)",
+   "classification": "Paintings",
+   "credit_line": "Catharine Lorillard Wolfe Collection, Wolfe Fund, 1907",
+   "accession": "07.122",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-35674-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-35674-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/438815",
+   "look": "Find the big dog. Who is sitting on it?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-459109",
+   "day": 33,
+   "week": 5,
+   "day_of_week": 5,
+   "title": "Figures on the Beach",
+   "short_title": "Figures on the Beach",
+   "artist": "Auguste Renoir",
+   "artist_prefix": "",
+   "date": "1890",
+   "medium": "Oil on canvas",
+   "dimensions": "20 3/4 × 25 1/4 in. (52.7 × 64.1 cm)\r\nFramed: 33 1/16 × 37 5/8 in. (84 × 95.6 cm)",
+   "classification": "Paintings",
+   "credit_line": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.198",
+   "image": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-34500-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/rl/original/DP-34500-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/459109",
+   "look": "Find the sailboats far out on the sea. Who is standing on the beach?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437430",
+   "day": 34,
+   "week": 5,
+   "day_of_week": 6,
+   "title": "By the Seashore",
+   "short_title": "By the Seashore",
+   "artist": "Auguste Renoir",
+   "artist_prefix": "",
+   "date": "1883",
+   "medium": "Oil on canvas",
+   "dimensions": "36 1/4 x 28 1/2 in. (92.1 x 72.4 cm)",
+   "classification": "Paintings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.125",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-039.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-039.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437430",
+   "look": "Find the sea behind the woman in the chair. What is she wearing on her head?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-438012",
+   "day": 35,
+   "week": 5,
+   "day_of_week": 7,
+   "title": "Bouquet of Chrysanthemums",
+   "short_title": "Bouquet of Chrysanthemums",
+   "artist": "Auguste Renoir",
+   "artist_prefix": "",
+   "date": "1881",
+   "medium": "Oil on canvas",
+   "dimensions": "26 x 21 7/8 in. (66 x 55.6 cm)",
+   "classification": "Paintings",
+   "credit_line": "The Walter H. and Leonore Annenberg Collection, Bequest of Walter H. Annenberg, 2002",
+   "accession": "2003.20.10",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1877.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1877.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/438012",
+   "look": "Look at the flowers. How many different colors can you count?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-37094",
+   "day": 36,
+   "week": 6,
+   "day_of_week": 1,
+   "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake (Ōhashi Atake no yūdachi), from the series One Hundred Famous Views of Edo (Meisho Edo hyakkei)",
+   "short_title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+   "artist": "Utagawa Hiroshige",
+   "artist_prefix": "",
+   "date": "1857",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "14 3/8 x 9 9/16 in. (36.5 x 24.3 cm)",
+   "classification": "Prints",
+   "credit_line": "Purchase, Joseph Pulitzer Bequest, 1918",
+   "accession": "JP644",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP121526.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP121526.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/37094",
+   "look": "Find the people hurrying across the bridge. What are they carrying to keep dry?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-37095",
+   "day": 37,
+   "week": 6,
+   "day_of_week": 2,
+   "title": "Taiko Bridge, Meguro, on a Snowy Evening",
+   "short_title": "Taiko Bridge, Meguro, on a Snowy Evening",
+   "artist": "Utagawa Hiroshige",
+   "artist_prefix": "",
+   "date": "4th month snake year 1857",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "14 1/4 x 9 1/4 in. (36.2 x 23.5 cm)",
+   "classification": "Prints",
+   "credit_line": "Purchase, Joseph Pulitzer Bequest, 1918",
+   "accession": "JP645",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP121527.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP121527.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/37095",
+   "look": "Find the round bridge covered in snow. What else is white in this picture?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-37096",
+   "day": 38,
+   "week": 6,
+   "day_of_week": 3,
+   "title": "Maples at Mama, from the series One Hundred Famous Views of Edo",
+   "short_title": "Maples at Mama",
+   "artist": "Utagawa Hiroshige",
+   "artist_prefix": "",
+   "date": "ca. 1857",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "14 1/8 × 9 1/16 in. (35.9 × 23 cm)",
+   "classification": "Prints",
+   "credit_line": "Purchase, Joseph Pulitzer Bequest, 1918",
+   "accession": "JP646",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP121529.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP121529.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/37096",
+   "look": "Look through the red leaves. What can you see far away?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-45293",
+   "day": 39,
+   "week": 6,
+   "day_of_week": 4,
+   "title": "Full Moon at Takanawa",
+   "short_title": "Full Moon at Takanawa",
+   "artist": "Utagawa Hiroshige",
+   "artist_prefix": "",
+   "date": "ca. 1831",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "H. 9 5/8 in. (24.4 cm); W. 15 1/8 in. (38.4 cm)",
+   "classification": "Prints",
+   "credit_line": "Rogers Fund, 1922",
+   "accession": "JP1313",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP123225.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP123225.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/45293",
+   "look": "Count the birds flying past the full moon.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-44894",
+   "day": 40,
+   "week": 6,
+   "day_of_week": 5,
+   "title": "Golden Pheasant and Pine Shoots in Snow",
+   "short_title": "Golden Pheasant and Pine Shoots in Snow",
+   "artist": "Utagawa Hiroshige",
+   "artist_prefix": "",
+   "date": "ca. 1835",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "14 1/2 x 6 1/2 in. (36.8 x 16.5 cm)",
+   "classification": "Prints",
+   "credit_line": "The Howard Mansfield Collection, Purchase, Rogers Fund, 1936",
+   "accession": "JP2539",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP140958.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP140958.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/44894",
+   "look": "Find the bird's long tail. What colors are its feathers?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-45023",
+   "day": 41,
+   "week": 6,
+   "day_of_week": 6,
+   "title": "Mallard Ducks and Snow-covered Reeds",
+   "short_title": "Mallard Ducks and Snow-covered Reeds",
+   "artist": "Utagawa Hiroshige",
+   "artist_prefix": "",
+   "date": "ca. 1843",
+   "medium": "Woodblock print",
+   "dimensions": "H. 14 7/8 in. (37.8 cm); W. 5 1/16 in. (12.9 cm)",
+   "classification": "Prints",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "JP1895",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP121538.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP121538.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/45023",
+   "look": "Find the two ducks. What are they doing in the water?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-37093",
+   "day": 42,
+   "week": 6,
+   "day_of_week": 7,
+   "title": "Fireworks at Ryōgoku Bridge, from the series One Hundred Famous Views of Edo",
+   "short_title": "Fireworks at Ryōgoku Bridge",
+   "artist": "Utagawa Hiroshige",
+   "artist_prefix": "",
+   "date": "1858",
+   "medium": "Woodblock print; ink and color on paper",
+   "dimensions": "Image: 13 1/4 × 8 3/4 in. (33.7 × 22.2 cm)",
+   "classification": "Prints",
+   "credit_line": "Purchase, Joseph Pulitzer Bequest, 1918",
+   "accession": "JP642",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP121524.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/as/original/DP121524.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/37093",
+   "look": "Find the fireworks in the night sky. Where are the boats?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437397",
+   "day": 43,
+   "week": 7,
+   "day_of_week": 1,
+   "title": "Self-Portrait",
+   "short_title": "Self-Portrait",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "artist_prefix": "",
+   "date": "1660",
+   "medium": "Oil on canvas",
+   "dimensions": "31 5/8 x 26 1/2 in. (80.3 x 67.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Benjamin Altman, 1913",
+   "accession": "14.40.618",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-16323-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-16323-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437397",
+   "look": "Look at the artist's face. Where is the light shining on him?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437394",
+   "day": 44,
+   "week": 7,
+   "day_of_week": 2,
+   "title": "Aristotle with a Bust of Homer",
+   "short_title": "Aristotle with a Bust of Homer",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "artist_prefix": "",
+   "date": "1653",
+   "medium": "Oil on canvas",
+   "dimensions": "56 1/2 x 53 3/4 in. (143.5 x 136.5 cm)",
+   "classification": "Paintings",
+   "credit_line": "Purchase, special contributions and funds given or bequeathed by friends of the Museum, 1961",
+   "accession": "61.198",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-30758-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-30758-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437394",
+   "look": "Find the man's hand resting on the white statue head. What is around his neck?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437398",
+   "day": 45,
+   "week": 7,
+   "day_of_week": 3,
+   "title": "Flora",
+   "short_title": "Flora",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "artist_prefix": "",
+   "date": "ca. 1654",
+   "medium": "Oil on canvas",
+   "dimensions": "39 3/8 x 36 1/8 in. (100 x 91.8 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Archer M. Huntington, in memory of his father, Collis Potter Huntington, 1926",
+   "accession": "26.101.10",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP120785.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP120785.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437398",
+   "look": "Find the flowers on her hat. What is she holding out in her hand?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437399",
+   "day": 46,
+   "week": 7,
+   "day_of_week": 4,
+   "title": "Man with a Magnifying Glass",
+   "short_title": "Man with a Magnifying Glass",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "artist_prefix": "",
+   "date": "early 1660s",
+   "medium": "Oil on canvas",
+   "dimensions": "36 x 29 1/4 in. (91.4 x 74.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Benjamin Altman, 1913",
+   "accession": "14.40.621",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145909.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP145909.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437399",
+   "look": "Look at the man's face. Can you find his hand in the dark?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437402",
+   "day": 47,
+   "week": 7,
+   "day_of_week": 5,
+   "title": "Woman with a Pink",
+   "short_title": "Woman with a Pink",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "artist_prefix": "",
+   "date": "early 1660s",
+   "medium": "Oil on canvas",
+   "dimensions": "36 1/4 x 29 3/8 in. (92.1 x 74.6 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Benjamin Altman, 1913",
+   "accession": "14.40.622",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145910.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP145910.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437402",
+   "look": "Find the small flower in the woman's hand. What color is it?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-337491",
+   "day": 48,
+   "week": 7,
+   "day_of_week": 6,
+   "title": "Cottage among Trees",
+   "short_title": "Cottage among Trees",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "artist_prefix": "",
+   "date": "ca. 1650",
+   "medium": "Pen and brown ink, brush and brown wash, on paper washed with brown",
+   "dimensions": "6 3/4 x 10 7/8 in.  (17.1 x 27.6 cm); vertical strip 6 3/4 x 1 1/4 in. (17.2 x 3.2 cm) added by artist to the sheet at right.",
+   "classification": "Drawings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.939",
+   "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP832659.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/dp/original/DP832659.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/337491",
+   "look": "This is a drawing in brown ink. Find the cottage hiding among the trees.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-347891",
+   "day": 49,
+   "week": 7,
+   "day_of_week": 7,
+   "title": "Woman Reading",
+   "short_title": "Woman Reading",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "artist_prefix": "",
+   "date": "1606–69",
+   "medium": "Pen and brown ink, brush and brown wash; framing lines in pen and brown ink",
+   "dimensions": "sheet: 2 5/8 x 3 7/16 in. (6.7 x 8.8 cm)",
+   "classification": "Drawings",
+   "credit_line": "Rogers Fund, 1926",
+   "accession": "26.208",
+   "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800595.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/dp/original/DP800595.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/347891",
+   "look": "Find the woman reading. Is the drawing quick or careful?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-438817",
+   "day": 50,
+   "week": 8,
+   "day_of_week": 1,
+   "title": "The Dance Class",
+   "short_title": "The Dance Class",
+   "artist": "Edgar Degas",
+   "artist_prefix": "",
+   "date": "1874",
+   "medium": "Oil on canvas",
+   "dimensions": "32 7/8 x 30 3/8 in. (83.5 x 77.2 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Mrs. Harry Payne Bingham, 1986",
+   "accession": "1987.47.1",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20101-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-20101-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/438817",
+   "look": "Find the dancers in white skirts. Who is standing with a stick?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436139",
+   "day": 51,
+   "week": 8,
+   "day_of_week": 2,
+   "title": "Dancers Practicing at the Barre",
+   "short_title": "Dancers Practicing at the Barre",
+   "artist": "Edgar Degas",
+   "artist_prefix": "",
+   "date": "1877",
+   "medium": "Mixed media on canvas",
+   "dimensions": "29 3/4 x 32 in. (75.6 x 81.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.34",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT840.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT840.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436139",
+   "look": "Look at the dancers at the barre. What are their legs doing?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436140",
+   "day": 52,
+   "week": 8,
+   "day_of_week": 3,
+   "title": "Dancers, Pink and Green",
+   "short_title": "Dancers, Pink and Green",
+   "artist": "Edgar Degas",
+   "artist_prefix": "",
+   "date": "ca. 1890",
+   "medium": "Oil on canvas",
+   "dimensions": "32 3/8 x 29 3/4 in. (82.2 x 75.6 cm)",
+   "classification": "Paintings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.42",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-033.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-033.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436140",
+   "look": "What colors are the dancers' skirts? Can you find the pink ones?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436141",
+   "day": 53,
+   "week": 8,
+   "day_of_week": 4,
+   "title": "The Dancing Class",
+   "short_title": "The Dancing Class",
+   "artist": "Edgar Degas",
+   "artist_prefix": "",
+   "date": "ca. 1870",
+   "medium": "Oil on wood",
+   "dimensions": "7 3/4 x 10 5/8 in. (19.7 x 27 cm)",
+   "classification": "Paintings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.184",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25445-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-25445-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436141",
+   "look": "Find the tall mirror and the dark case on the floor. How many dancers can you count?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437993",
+   "day": 54,
+   "week": 8,
+   "day_of_week": 5,
+   "title": "At the Milliner's",
+   "short_title": "At the Milliner's",
+   "artist": "Edgar Degas",
+   "artist_prefix": "",
+   "date": "1881",
+   "medium": "Pastel on five pieces of wove paper, backed with paper, and laid down on canvas",
+   "dimensions": "27 1/4 x 27 1/4 in. (69.2 x 69.2 cm)",
+   "classification": "Pastels & Oil Sketches on Paper",
+   "credit_line": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1997, Bequest of Walter H. Annenberg, 2002",
+   "accession": "1997.391.1",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1915.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1915.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437993",
+   "look": "Find the hats. Which hat would you choose?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-436174",
+   "day": 55,
+   "week": 8,
+   "day_of_week": 6,
+   "title": "A Woman Ironing",
+   "short_title": "A Woman Ironing",
+   "artist": "Edgar Degas",
+   "artist_prefix": "",
+   "date": "1873",
+   "medium": "Oil on canvas",
+   "dimensions": "21 3/8 x 15 1/2 in. (54.3 x 39.4 cm)",
+   "classification": "Paintings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.46",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1910.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1910.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/436174",
+   "look": "Find the iron. What is the woman working on?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-459098",
+   "day": 56,
+   "week": 8,
+   "day_of_week": 7,
+   "title": "View of Saint-Valéry-sur-Somme",
+   "short_title": "View of Saint-Valéry-sur-Somme",
+   "artist": "Edgar Degas",
+   "artist_prefix": "",
+   "date": "1896–98",
+   "medium": "Oil on canvas",
+   "dimensions": "20 × 24 in. (50.8 × 61 cm)\r\nFramed: 28 7/8 × 33 in. (73.3 × 83.8 cm)",
+   "classification": "Paintings",
+   "credit_line": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.167",
+   "image": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-34473-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/rl/original/DP-34473-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/459098",
+   "look": "Look at the town and the fields. What colors are the roofs?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-10497",
+   "day": 57,
+   "week": 9,
+   "day_of_week": 1,
+   "title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+   "short_title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm: The Oxbow",
+   "artist": "Thomas Cole",
+   "artist_prefix": "",
+   "date": "1836",
+   "medium": "Oil on canvas",
+   "dimensions": "51 1/2 x 76 in. (130.8 x 193 cm)",
+   "classification": "",
+   "credit_line": "Gift of Mrs. Russell Sage, 1908",
+   "accession": "08.228",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-12550-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP-12550-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/10497",
+   "look": "Find the river that bends like a big U. Where is the storm?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-10496",
+   "day": 58,
+   "week": 9,
+   "day_of_week": 2,
+   "title": "The Mountain Ford",
+   "short_title": "The Mountain Ford",
+   "artist": "Thomas Cole",
+   "artist_prefix": "",
+   "date": "1846",
+   "medium": "Oil on canvas",
+   "dimensions": "28 1/4 x 40 1/16 in. (71.8 x 101.8 cm)",
+   "classification": "",
+   "credit_line": "Bequest of Maria DeWitt Jesup, from the collection of her husband, Morris K. Jesup, 1914",
+   "accession": "15.30.63",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT216681.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DT216681.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/10496",
+   "look": "Find the rider by the water. How tall is the mountain behind?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-10501",
+   "day": 59,
+   "week": 9,
+   "day_of_week": 3,
+   "title": "View on the Catskill—Early Autumn",
+   "short_title": "View on the Catskill: Early Autumn",
+   "artist": "Thomas Cole",
+   "artist_prefix": "",
+   "date": "1836–37",
+   "medium": "Oil on canvas",
+   "dimensions": "39 x 63 in. (99.1 x 160cm)",
+   "classification": "",
+   "credit_line": "Gift in memory of Jonathan Sturges by his children, 1895",
+   "accession": "95.13.3",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT2639.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DT2639.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/10501",
+   "look": "Find the trees with autumn colors. Where does the river go?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-10500",
+   "day": 60,
+   "week": 9,
+   "day_of_week": 4,
+   "title": "A View near Tivoli (Morning)",
+   "short_title": "A View near Tivoli",
+   "artist": "Thomas Cole",
+   "artist_prefix": "",
+   "date": "1832",
+   "medium": "Oil on canvas",
+   "dimensions": "14 3/4 x 23 1/8in. (37.5 x 58.7cm)",
+   "classification": "",
+   "credit_line": "Rogers Fund, 1903",
+   "accession": "03.27",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT208249.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DT208249.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/10500",
+   "look": "Find the old stone arch. What is the weather like?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-10499",
+   "day": 61,
+   "week": 9,
+   "day_of_week": 5,
+   "title": "The Titan's Goblet",
+   "short_title": "The Titan's Goblet",
+   "artist": "Thomas Cole",
+   "artist_prefix": "",
+   "date": "1833",
+   "medium": "Oil on canvas",
+   "dimensions": "19 3/8 x 16 1/8 in. (49.2 x 41 cm)",
+   "classification": "",
+   "credit_line": "Gift of Samuel P. Avery Jr., 1904",
+   "accession": "04.29.2",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-12799-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP-12799-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/10499",
+   "look": "Look at the giant stone cup in the landscape. What is it standing on?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-21693",
+   "day": 62,
+   "week": 9,
+   "day_of_week": 6,
+   "title": "Clouds",
+   "short_title": "Clouds",
+   "artist": "Thomas Cole",
+   "artist_prefix": "",
+   "date": "ca. 1838",
+   "medium": "Oil on paper laid down on canvas",
+   "dimensions": "8 3/4 × 10 7/8 in. (22.2 × 27.6 cm)",
+   "classification": "",
+   "credit_line": "Morris K. Jesup Fund, 2013",
+   "accession": "2013.201",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP300700.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP300700.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/21693",
+   "look": "Look at the cloud. What shape do you see in it?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-20639",
+   "day": 63,
+   "week": 9,
+   "day_of_week": 7,
+   "title": "Sketch for View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm (The Oxbow)",
+   "short_title": "Sketch for View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm",
+   "artist": "Thomas Cole",
+   "artist_prefix": "",
+   "date": "1836",
+   "medium": "Oil and pencil on composition board",
+   "dimensions": "5 1/2 x 9 3/8 in. (14 x 23.8 cm)",
+   "classification": "",
+   "credit_line": "Purchase, Gift of Mrs. Delancey Thorn Grant, in memory of her mother, Louise Floyd-Jones Thorn, by exchange and Friends of the American Wing Fund, 2014",
+   "accession": "2014.59",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP325433.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP325433.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/20639",
+   "look": "This is a sketch for the bending river painting. What did the artist leave out?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437680",
+   "day": 64,
+   "week": 10,
+   "day_of_week": 1,
+   "title": "The Bridge at Villeneuve-la-Garenne",
+   "short_title": "The Bridge at Villeneuve-la-Garenne",
+   "artist": "Alfred Sisley",
+   "artist_prefix": "",
+   "date": "1872",
+   "medium": "Oil on canvas",
+   "dimensions": "19 1/2 x 25 3/4 in. (49.5 x 65.4 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Mr. and Mrs. Henry Ittleson Jr., 1964",
+   "accession": "64.287",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-041.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-041.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437680",
+   "look": "Find the bridge. What is under it, and what is behind it?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437686",
+   "day": 65,
+   "week": 10,
+   "day_of_week": 2,
+   "title": "Rue Eugène Moussoir at Moret: Winter",
+   "short_title": "Rue Eugène Moussoir at Moret: Winter",
+   "artist": "Alfred Sisley",
+   "artist_prefix": "",
+   "date": "1891",
+   "medium": "Oil on canvas",
+   "dimensions": "18 3/8 x 22 1/4 in. (46.7 x 56.5 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Ralph Friedman, 1992",
+   "accession": "1992.366",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-33708-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-33708-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437686",
+   "look": "Look at the snow on the street. Can you find people walking?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-459121",
+   "day": 66,
+   "week": 10,
+   "day_of_week": 3,
+   "title": "Allée of Chestnut Trees",
+   "short_title": "Allée of Chestnut Trees",
+   "artist": "Alfred Sisley",
+   "artist_prefix": "",
+   "date": "1878",
+   "medium": "Oil on canvas",
+   "dimensions": "19 3/4 in. × 24 in. (50.2 × 61 cm)\r\nFramed: 27 3/8 × 31 3/8 in. (69.5 × 79.7 cm)",
+   "classification": "Paintings",
+   "credit_line": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.211",
+   "image": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-34504-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/rl/original/DP-34504-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/459121",
+   "look": "Find the long row of trees. Where does the path lead?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-901617",
+   "day": 67,
+   "week": 10,
+   "day_of_week": 4,
+   "title": "The Seine at Bougival",
+   "short_title": "The Seine at Bougival",
+   "artist": "Alfred Sisley",
+   "artist_prefix": "",
+   "date": "1876",
+   "medium": "Oil on canvas",
+   "dimensions": "18 1/4 x 24 1/8 in. (46.4 x 61.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Mr. and Mrs. Douglas Dillon, 1992",
+   "accession": "1992.103.4",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP323410.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP323410.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/901617",
+   "look": "Find the river. What is the sky doing today?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437683",
+   "day": 68,
+   "week": 10,
+   "day_of_week": 5,
+   "title": "Sahurs Meadows in Morning Sun",
+   "short_title": "Sahurs Meadows in Morning Sun",
+   "artist": "Alfred Sisley",
+   "artist_prefix": "",
+   "date": "1894",
+   "medium": "Oil on canvas",
+   "dimensions": "28 3/4 x 36 1/4 in. (73 x 92.1 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Janice H. Levin, 1991",
+   "accession": "1991.277.3",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20336-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-20336-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437683",
+   "look": "Look at the meadow in the morning sun. What colors make the grass?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-339772",
+   "day": 69,
+   "week": 10,
+   "day_of_week": 6,
+   "title": "Four Geese by the River",
+   "short_title": "Four Geese by the River",
+   "artist": "Alfred Sisley",
+   "artist_prefix": "",
+   "date": "1885–97",
+   "medium": "Pastel",
+   "dimensions": "13 11/16 x 17 3/16 in.  (34.8 x 43.7 cm)",
+   "classification": "Drawings",
+   "credit_line": "Bequest of Joan Whitney Payson, 1975",
+   "accession": "1976.201.10",
+   "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP224970.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/dp/original/DP224970.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/339772",
+   "look": "Count the geese by the river.",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437684",
+   "day": 70,
+   "week": 10,
+   "day_of_week": 7,
+   "title": "The Road from Moret to Saint-Mammès",
+   "short_title": "The Road from Moret to Saint-Mammès",
+   "artist": "Alfred Sisley",
+   "artist_prefix": "",
+   "date": "1883–85",
+   "medium": "Oil on canvas",
+   "dimensions": "19 7/8 x 24 1/4 in. (50.5 x 61.5 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Joan Whitney Payson, 1975",
+   "accession": "1976.201.18",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP323408.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP323408.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437684",
+   "look": "Find the red roof. Where does the road go?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437310",
+   "day": 71,
+   "week": 11,
+   "day_of_week": 1,
+   "title": "The Boulevard Montmartre on a Winter Morning",
+   "short_title": "The Boulevard Montmartre on a Winter Morning",
+   "artist": "Camille Pissarro",
+   "artist_prefix": "",
+   "date": "1897",
+   "medium": "Oil on canvas",
+   "dimensions": "25 1/2 x 32 in. (64.8 x 81.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Katrin S. Vietor, in loving memory of Ernest G. Vietor, 1960",
+   "accession": "60.174",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21959-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-21959-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437310",
+   "look": "Look down at the busy street. Can you find carriages and trees?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437313",
+   "day": 72,
+   "week": 11,
+   "day_of_week": 2,
+   "title": "The Garden of the Tuileries on a Spring Morning",
+   "short_title": "The Garden of the Tuileries on a Spring Morning",
+   "artist": "Camille Pissarro",
+   "artist_prefix": "",
+   "date": "1899",
+   "medium": "Oil on canvas",
+   "dimensions": "28 7/8 x 36 1/4 in. (73.3 x 92.1 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift of Mr. and Mrs. Douglas Dillon, 1992",
+   "accession": "1992.103.3",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1042.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1042.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437313",
+   "look": "Find the garden paths. Does this look like spring to you?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437312",
+   "day": 73,
+   "week": 11,
+   "day_of_week": 3,
+   "title": "The Garden of the Tuileries on a Winter Afternoon",
+   "short_title": "The Garden of the Tuileries on a Winter Afternoon",
+   "artist": "Camille Pissarro",
+   "artist_prefix": "",
+   "date": "1899",
+   "medium": "Oil on canvas",
+   "dimensions": "28 7/8 x 36 3/8 in. (73.3 x 92.4 cm)",
+   "classification": "Paintings",
+   "credit_line": "Gift from the Collection of Marshall Field III, 1979",
+   "accession": "1979.414",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-037.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-037.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437312",
+   "look": "This is the same garden in winter. What changed from the spring picture?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437311",
+   "day": 74,
+   "week": 11,
+   "day_of_week": 4,
+   "title": "Rue de l'Epicerie, Rouen (Effect of Sunlight)",
+   "short_title": "Rue de l'Epicerie, Rouen",
+   "artist": "Camille Pissarro",
+   "artist_prefix": "",
+   "date": "1898",
+   "medium": "Oil on canvas",
+   "dimensions": "32 x 25 5/8 in. (81.3 x 65.1 cm)",
+   "classification": "Paintings",
+   "credit_line": "Purchase, Mr. and Mrs. Richard J. Bernhard Gift, 1960",
+   "accession": "60.5",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1139.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1139.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437311",
+   "look": "Find the tall church towers. Who is busy in the street below?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437302",
+   "day": 75,
+   "week": 11,
+   "day_of_week": 5,
+   "title": "Barges at Pontoise",
+   "short_title": "Barges at Pontoise",
+   "artist": "Camille Pissarro",
+   "artist_prefix": "",
+   "date": "1876",
+   "medium": "Oil on canvas",
+   "dimensions": "18 1/8 x 21 5/8 in. (46 x 54.9 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Mary Cushing Fosburgh, 1978",
+   "accession": "1979.135.16",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21954-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-21954-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437302",
+   "look": "Find the boats on the river. What is coming out of the chimney?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-437317",
+   "day": 76,
+   "week": 11,
+   "day_of_week": 6,
+   "title": "Still Life with Apples and Pitcher",
+   "short_title": "Still Life with Apples and Pitcher",
+   "artist": "Camille Pissarro",
+   "artist_prefix": "",
+   "date": "1872",
+   "medium": "Oil on canvas",
+   "dimensions": "18 1/4 x 22 1/4 in. (46.4 x 56.5 cm)",
+   "classification": "Paintings",
+   "credit_line": "Purchase, Mr. and Mrs. Richard J. Bernhard Gift, by exchange, 1983",
+   "accession": "1983.166",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21958-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-21958-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/437317",
+   "look": "Count the apples. What else is on the table?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-438738",
+   "day": 77,
+   "week": 11,
+   "day_of_week": 7,
+   "title": "Haystacks, Morning, Eragny",
+   "short_title": "Haystacks, Morning, Eragny",
+   "artist": "Camille Pissarro",
+   "artist_prefix": "",
+   "date": "1899",
+   "medium": "Oil on canvas",
+   "dimensions": "25 x 31 1/2 in. (63.5 x 80 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Douglas Dillon, 2003",
+   "accession": "2004.359",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20613-001.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-20613-001.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/438738",
+   "look": "Find the haystack. What time of day do you think it is?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-12152",
+   "day": 78,
+   "week": 12,
+   "day_of_week": 1,
+   "title": "Oxen",
+   "short_title": "Oxen",
+   "artist": "John Singer Sargent",
+   "artist_prefix": "",
+   "date": "ca. 1910",
+   "medium": "Watercolor, graphite, and wax crayon on white wove paper",
+   "dimensions": "13 15/16 x 19 15/16 in. (35.4 x 50.6 cm)",
+   "classification": "",
+   "credit_line": "Gift of Mrs. Francis Ormond, 1950",
+   "accession": "50.130.67",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT287186.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DT287186.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/12152",
+   "look": "Find the white ox lying in the straw. Is it resting or working?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-12066",
+   "day": 79,
+   "week": 12,
+   "day_of_week": 2,
+   "title": "Alligators",
+   "short_title": "Alligators",
+   "artist": "John Singer Sargent",
+   "artist_prefix": "",
+   "date": "1917",
+   "medium": "Watercolor, graphite, and wax crayon on white wove paper",
+   "dimensions": "15 13/16 x 20 15/16 in. (40.2 x 53.2 cm)",
+   "classification": "",
+   "credit_line": "Gift of Mrs. Francis Ormond, 1950",
+   "accession": "50.130.63",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/50.130.63.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/50.130.63.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/12066",
+   "look": "Count the alligators. Are they awake or asleep?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-12162",
+   "day": 80,
+   "week": 12,
+   "day_of_week": 3,
+   "title": "Reapers Resting in a Wheat Field",
+   "short_title": "Reapers Resting in a Wheat Field",
+   "artist": "John Singer Sargent",
+   "artist_prefix": "",
+   "date": "1885",
+   "medium": "Oil on canvas",
+   "dimensions": "28 x 36 in. (71.1 x 91.4 cm)",
+   "classification": "",
+   "credit_line": "Gift of Mrs. Francis Ormond, 1950",
+   "accession": "50.130.14",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT5587.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DT5587.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/12162",
+   "look": "Find the people resting in the wheat field. What color is the field?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-12297",
+   "day": 81,
+   "week": 12,
+   "day_of_week": 4,
+   "title": "Small Boats",
+   "short_title": "Small Boats",
+   "artist": "John Singer Sargent",
+   "artist_prefix": "",
+   "date": "1913",
+   "medium": "Watercolor and graphite on white wove paper",
+   "dimensions": "10 x 13 15/16 in. (25.4 x 35.4 cm)",
+   "classification": "",
+   "credit_line": "Gift of Mrs. Francis Ormond, 1950",
+   "accession": "50.130.70",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/ap50.130.70.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/ap50.130.70.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/12297",
+   "look": "Find the boats. What colors make the water?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-12042",
+   "day": 82,
+   "week": 12,
+   "day_of_week": 5,
+   "title": "View from Mount Pilatus",
+   "short_title": "View from Mount Pilatus",
+   "artist": "John Singer Sargent",
+   "artist_prefix": "",
+   "date": "1870",
+   "medium": "Watercolor on white wove paper",
+   "dimensions": "8 3/8 x 11 5/8 in. (21.3 x 29.5 cm)",
+   "classification": "",
+   "credit_line": "Gift of Mrs. Francis Ormond, 1950",
+   "accession": "50.130.82e",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/50.130.82e.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/50.130.82e.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/12042",
+   "look": "Look at the mountains and the sky. What colors do you see at the top?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-12116",
+   "day": 83,
+   "week": 12,
+   "day_of_week": 6,
+   "title": "In the Generalife",
+   "short_title": "In the Generalife",
+   "artist": "John Singer Sargent",
+   "artist_prefix": "",
+   "date": "1912",
+   "medium": "Watercolor, wax crayon, and graphite on white wove paper",
+   "dimensions": "14 3/4 x 17 7/8 in. (37.5 x 45.4 cm)\r\nMat: 22 × 28 in. (55.9 × 71.1 cm)\r\nFramed (standard exhibition frame): 24 1/2 × 30 1/2 × 1 1/8 in. (62.2 × 77.5 × 2.9 cm)",
+   "classification": "",
+   "credit_line": "Purchase, Joseph Pulitzer Bequest, 1915",
+   "accession": "15.142.8",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP323590.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DP323590.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/12116",
+   "look": "Find the person painting. What are the others doing?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-12036",
+   "day": 84,
+   "week": 12,
+   "day_of_week": 7,
+   "title": "Mules",
+   "short_title": "Mules",
+   "artist": "John Singer Sargent",
+   "artist_prefix": "",
+   "date": "1918",
+   "medium": "Watercolor, graphite, and wax crayon on off-white wove paper",
+   "dimensions": "13 3/16 x 20 15/16 in. (33.5 x 53.2 cm)",
+   "classification": "",
+   "credit_line": "Gift of Mrs. Francis Ormond, 1950",
+   "accession": "50.130.49",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT355152.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ad/original/DT355152.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/12036",
+   "look": "Count the mules. Which way are they facing?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435866",
+   "day": 85,
+   "week": 13,
+   "day_of_week": 1,
+   "title": "Apples",
+   "short_title": "Apples",
+   "artist": "Paul Cézanne",
+   "artist_prefix": "",
+   "date": "1878–79",
+   "medium": "Oil on canvas",
+   "dimensions": "Overall: 9 x 13 in. (22.9 x 33 cm)",
+   "classification": "Paintings",
+   "credit_line": "The Mr. and Mrs. Henry Ittleson Jr. Purchase Fund, 1961",
+   "accession": "61.103",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1940.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1940.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435866",
+   "look": "Count the apples. Which one looks the ripest?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435883",
+   "day": 86,
+   "week": 13,
+   "day_of_week": 2,
+   "title": "Still Life with Apples and Pears",
+   "short_title": "Still Life with Apples and Pears",
+   "artist": "Paul Cézanne",
+   "artist_prefix": "",
+   "date": "ca. 1891–92",
+   "medium": "Oil on canvas",
+   "dimensions": "Overall: 17 5/8 x 23 1/8 in. (44.8 x 58.7 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Stephen C. Clark, 1960",
+   "accession": "61.101.3",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-049.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-049.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435883",
+   "look": "Find the apples and the pears. Is the table cloth smooth or rumpled?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435882",
+   "day": 87,
+   "week": 13,
+   "day_of_week": 3,
+   "title": "Still Life with Apples and a Pot of Primroses",
+   "short_title": "Still Life with Apples and a Pot of Primroses",
+   "artist": "Paul Cézanne",
+   "artist_prefix": "",
+   "date": "ca. 1890",
+   "medium": "Oil on canvas",
+   "dimensions": "28 3/4 x 36 3/8 in. (73 x 92.4 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Sam A. Lewisohn, 1951",
+   "accession": "51.112.1",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT47.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT47.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435882",
+   "look": "Find the flowers in the pot. What fruit is on the table?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435868",
+   "day": 88,
+   "week": 13,
+   "day_of_week": 4,
+   "title": "The Card Players",
+   "short_title": "The Card Players",
+   "artist": "Paul Cézanne",
+   "artist_prefix": "",
+   "date": "1890–92",
+   "medium": "Oil on canvas",
+   "dimensions": "25 3/4 x 32 1/4 in. (65.4 x 81.9 cm)",
+   "classification": "Paintings",
+   "credit_line": "Bequest of Stephen C. Clark, 1960",
+   "accession": "61.101.1",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP231550.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435868",
+   "look": "Find the men playing cards. Who is watching?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435878",
+   "day": 89,
+   "week": 13,
+   "day_of_week": 5,
+   "title": "Mont Sainte-Victoire",
+   "short_title": "Mont Sainte-Victoire",
+   "artist": "Paul Cézanne",
+   "artist_prefix": "",
+   "date": "ca. 1902–6",
+   "medium": "Oil on canvas",
+   "dimensions": "22 1/2 x 38 1/4 in. (57.2 x 97.2 cm)",
+   "classification": "Paintings",
+   "credit_line": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1994, Bequest of Walter H. Annenberg, 2002",
+   "accession": "1994.420",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/77J_045R2M.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/77J_045R2M.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435878",
+   "look": "Find the mountain. What shapes did the artist use for the land?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435872",
+   "day": 90,
+   "week": 13,
+   "day_of_week": 6,
+   "title": "The Gulf of Marseille Seen from L'Estaque",
+   "short_title": "The Gulf of Marseille Seen from L'Estaque",
+   "artist": "Paul Cézanne",
+   "artist_prefix": "",
+   "date": "ca. 1885",
+   "medium": "Oil on canvas",
+   "dimensions": "28 3/4 x 39 1/2 in. (73 x 100.3 cm)",
+   "classification": "Paintings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.67",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1029.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1029.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435872",
+   "look": "Find the blue water. Can you see the mountains across it?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  },
+  {
+   "id": "met-435873",
+   "day": 91,
+   "week": 13,
+   "day_of_week": 7,
+   "title": "Gustave Boyer (born 1840) in a Straw Hat",
+   "short_title": "Gustave Boyer in a Straw Hat",
+   "artist": "Paul Cézanne",
+   "artist_prefix": "",
+   "date": "1870–71",
+   "medium": "Oil on paper, laid down on canvas",
+   "dimensions": "Overall: 21 5/8 x 15 1/4 in. (54.9 x 38.7 cm)",
+   "classification": "Paintings",
+   "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.65",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1938.jpg",
+   "image_full": "https://images.metmuseum.org/CRDImages/ep/original/DT1938.jpg",
+   "object_url": "https://www.metmuseum.org/art/collection/search/435873",
+   "look": "Look at the man's straw hat and beard. What colors do you see in his face?",
+   "minutes": 5,
+   "content": {
+    "severity": "none",
+    "note": "",
+    "skip_summary": ""
+   },
+   "standards": [
+    {
+     "code": "VA:Re8.1.Pka",
+     "bands": [
+      "little"
+     ]
+    },
+    {
+     "code": "VA:Re8.1.2a",
+     "bands": [
+      "kids",
+      "family"
+     ]
+    },
+    {
+     "code": "Anchor Standard 7",
+     "bands": [
+      "teens"
+     ]
+    }
+   ],
+   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+  }
+ ]
+}
