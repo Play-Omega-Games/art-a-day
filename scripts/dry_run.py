@@ -17,11 +17,15 @@ QUESTIONS = [
     "If you could give it a new title, what would it be?",
     "How is it like or unlike the last picture we looked at?",
 ]
+POS_334247 = plan["orders"]["artist_week"].index("met-334247")
 SCEN = {
     "usual": dict(band="family", order="artist_week", look="quick", stronger="show_after_note", start="2026-11-30", step=1, time="8:00 AM", days="every"),
     "little-mixed": dict(band="little", order="mixed", look="quick", stronger="show_after_note", start="2026-12-01", step=7, time="9:00 AM", days="tuesdays"),
     "kids-longer-note": dict(band="kids", order="artist_week", look="longer", stronger="show_after_note", start="2026-11-30", step=1, time="3:30 PM", days="weekdays", position=18),
     "teens-skip": dict(band="teens", order="artist_week", look="quick", stronger="skip", start="2026-11-30", step=1, time="7:00 PM", days="every", position=19),
+    # usual settings, setup finished Sat Nov 28 at 11:40 PM ET, after picture time: the first picture goes now, the next tomorrow;
+    # it starts at Rosa Bonheur's undated drawing (met-334247) to show its caption line
+    "setup-late": dict(band="family", order="artist_week", look="quick", stronger="show_after_note", start="2026-11-28", step=1, time="8:00 AM", days="every", position=POS_334247, setup_late="11:40 PM"),
 }[scen]
 prof = dict(band=SCEN["band"], order=SCEN["order"], look=SCEN["look"], stronger=SCEN["stronger"], time=SCEN["time"], tz="America/New_York",
             start=SCEN["start"], days=SCEN["days"], position=SCEN.get("position", 0), seen=[], skipped=[], favorites=[], artists_met=[],
@@ -40,7 +44,7 @@ def next_fit(msgs, today):
             prof["position"] += 1; continue
         if prof["stronger"] == "skip" and w["content"]["severity"] in ("medium", "high"):
             prof["skipped"].append({"id": wid, "date": today}); prof["position"] += 1
-            msgs.append("Today's planned picture, %s, is one your settings skip. Here's what it shows: %s" % (w["short_title"], w["content"]["skip_summary"]))
+            msgs.append(w)
             continue
         prof["position"] += 1
         return w
@@ -61,8 +65,17 @@ for d in range(3):
     msgs = []
     w = next_fit(msgs, today)
     n = d + 1
-    say("=" * 70); say("ROUTINE FIRES %s (%s) %s ET (day %d)" % (today, datetime.date.fromisoformat(today).strftime("%A"), prof["time"], n)); say("=" * 70)
-    for m in msgs: say("[msg] " + m); say()
+    say("=" * 70)
+    if d == 0 and SCEN.get("setup_late"):
+        say("SETUP FINISHED %s (%s) %s ET, after picture time (%s): the first picture is sent now (day 1)" % (today, datetime.date.fromisoformat(today).strftime("%A"), SCEN["setup_late"], prof["time"]))
+    else:
+        say("ROUTINE FIRES %s (%s) %s ET (day %d)" % (today, datetime.date.fromisoformat(today).strftime("%A"), prof["time"], n))
+    say("=" * 70)
+    if len(msgs) == 1:
+        say("[msg] Today's planned picture, %s, is one your settings skip. Here's what it shows: %s" % (msgs[0]["short_title"], msgs[0]["content"]["skip_summary"])); say()
+    elif msgs:
+        names = ", ".join(x["short_title"] for x in msgs[:-1]) + " and " + msgs[-1]["short_title"]
+        say("[msg] Today's planned pictures, %s, are ones your settings skip. Here's what they show: %s" % (names, " ".join("%s: %s" % (x["short_title"], x["content"]["skip_summary"]) for x in msgs))); say()
     wk = WEEK[w["week"]]
     if prof["order"] == "artist_week" and w["day_of_week"] == 1:
         say("[msg] This week's artist: %s. Seven pictures, one a day." % bio(wk))
@@ -133,6 +146,9 @@ for d in range(3):
         nxt = W[wid]; break
     if nxt:
         say("[msg] Lovely looking! Next time: %s, by %s." % (nxt["short_title"], nxt["artist"]))
+    if d == 0 and SCEN.get("setup_late"):
+        say("[msg] Your next picture comes tomorrow at %s." % prof["time"])
+    say("[check] Next shelf: %s" % ("not mentioned (never before the 3rd picture day)" if n < 3 else "not mentioned (no milestone yet)"))
     say()
 (out_dir / ("routine-3-days-%s.txt" % scen)).write_text("\n".join(out) + "\n")
 codes = {c["code"]: c for c in std["codes"]}

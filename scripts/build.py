@@ -81,7 +81,7 @@ def main():
             "content": {"severity": sev, "note": n[0] if n and sev in ("medium", "high") else "",
                         "skip_summary": n[1] if n and sev in ("medium", "high") else ""},
             "standards": [],
-            "license": "CC0 1.0 (Met Open Access, isPublicDomain true)",
+            "license": "Public domain (CC0 open access)",
         }
         weeks[-1]["works"].append(work["id"])
         works.append(work)
@@ -102,9 +102,9 @@ def main():
         "meta": {
             "name": "Art a Day", "series": "Omega Home Library: Morning Basket", "built": BUILT, "version": 1,
             "ages": "All ages (family mode always on)", "minutes": 5,
-            "source": "The Metropolitan Museum of Art Open Access (CC0), via the Met Collection API",
+            "source": "Public domain (CC0 open access)",
             "source_url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
-            "license_note": "Only objects the Met API marks isPublicDomain true. Images and data are CC0. Look prompts and notes by Omega Games, CC0.",
+            "license_note": "Public domain (CC0 open access). Look prompts and notes by Omega Games, CC0.",
             "works": len(works), "weeks": len(weeks), "severity_counts": sev, "excluded_at_review": excluded,
             "next_shelf": [
                 {"name": "Poem a Day", "link": "https://x.ai/bot/wtyqNmjwY8PLAoXeB6YQd", "why": "A poem a day, to go with the picture in a morning basket"},

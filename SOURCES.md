@@ -7,7 +7,7 @@
 | Standards codes (3 entries) | National Core Arts Standards, Visual Arts at a Glance PDF (nationalartsstandards.org). "National Coalition for Core Arts Standards (2014) National Core Arts Standards. Rights Administered by the State Education Agency Directors of Arts Education ... all rights reserved." | Codes only. The standards wording is copyrighted and is not copied into the plan, skills or Library Card (approved by John, Nov 26, 2026) | Nov 26, 2026 |
 | Icon (palette, duotone) | Phosphor Icons | MIT | Nov 26, 2026 |
 
-No third-party credits are shown to families beyond the plain statement that the images are public domain from a museum's open access collection. The "See it bigger" link in each daily message goes to the object's page on the museum's site.
+No third-party credits are shown to families beyond the plain statement that the images are public domain from a museum's open access collection. The "See it bigger" link in each daily message goes to the object's page on the museum's site. In the plan, `meta.source`, `meta.license_note` and each work's `license` say only "Public domain (CC0 open access)", with no museum name (Nov 28, 2026); the real source is this file, `meta.source_url`, each work's `object_url` and the curation data.
 
 ## Why only the Met
 The curriculum plan names the Met and the Art Institute of Chicago (both CC0). On Nov 26, 2026 the Art Institute's API (api.artic.edu) answered this box with a browser challenge, so its records could not be read or checked. Art a Day v1 uses the Met only. The Art Institute can be added in v2 once its API can be read and link-checked.
