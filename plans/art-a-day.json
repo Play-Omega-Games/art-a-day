@@ -6,9 +6,9 @@
   "version": 1,
   "ages": "All ages (family mode always on)",
   "minutes": 5,
-  "source": "The Metropolitan Museum of Art Open Access (CC0), via the Met Collection API",
+  "source": "Public domain (CC0 open access)",
   "source_url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
-  "license_note": "Only objects the Met API marks isPublicDomain true. Images and data are CC0. Look prompts and notes by Omega Games, CC0.",
+  "license_note": "Public domain (CC0 open access). Look prompts and notes by Omega Games, CC0.",
   "works": 91,
   "weeks": 13,
   "severity_counts": {
@@ -553,7 +553,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436528",
@@ -601,7 +601,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436532",
@@ -649,7 +649,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436533",
@@ -697,7 +697,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-459123",
@@ -745,7 +745,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436527",
@@ -793,7 +793,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436526",
@@ -841,7 +841,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-36491",
@@ -889,7 +889,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-36490",
@@ -937,7 +937,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-37322",
@@ -985,7 +985,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-36489",
@@ -1033,7 +1033,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-36502",
@@ -1081,7 +1081,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-36495",
@@ -1129,7 +1129,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-45816",
@@ -1177,7 +1177,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-11140",
@@ -1225,7 +1225,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-11120",
@@ -1273,7 +1273,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-11124",
@@ -1321,7 +1321,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-11114",
@@ -1369,7 +1369,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-11121",
@@ -1417,7 +1417,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-11127",
@@ -1465,7 +1465,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-11122",
@@ -1513,7 +1513,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435702",
@@ -1561,7 +1561,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435703",
@@ -1609,7 +1609,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435704",
@@ -1657,7 +1657,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-334339",
@@ -1705,7 +1705,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-201411",
@@ -1753,7 +1753,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-207574",
@@ -1801,7 +1801,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-334247",
@@ -1849,7 +1849,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437425",
@@ -1897,7 +1897,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437428",
@@ -1945,7 +1945,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-438014",
@@ -1993,7 +1993,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-438815",
@@ -2041,7 +2041,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-459109",
@@ -2089,7 +2089,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437430",
@@ -2137,7 +2137,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-438012",
@@ -2185,7 +2185,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-37094",
@@ -2233,7 +2233,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-37095",
@@ -2281,7 +2281,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-37096",
@@ -2329,7 +2329,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-45293",
@@ -2377,7 +2377,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-44894",
@@ -2425,7 +2425,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-45023",
@@ -2473,7 +2473,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-37093",
@@ -2521,7 +2521,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437397",
@@ -2569,7 +2569,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437394",
@@ -2617,7 +2617,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437398",
@@ -2665,7 +2665,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437399",
@@ -2713,7 +2713,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437402",
@@ -2761,7 +2761,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-337491",
@@ -2809,7 +2809,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-347891",
@@ -2857,7 +2857,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-438817",
@@ -2905,7 +2905,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436139",
@@ -2953,7 +2953,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436140",
@@ -3001,7 +3001,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436141",
@@ -3049,7 +3049,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437993",
@@ -3097,7 +3097,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-436174",
@@ -3145,7 +3145,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-459098",
@@ -3193,7 +3193,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-10497",
@@ -3241,7 +3241,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-10496",
@@ -3289,7 +3289,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-10501",
@@ -3337,7 +3337,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-10500",
@@ -3385,7 +3385,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-10499",
@@ -3433,7 +3433,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-21693",
@@ -3481,7 +3481,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-20639",
@@ -3529,7 +3529,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437680",
@@ -3577,7 +3577,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437686",
@@ -3625,7 +3625,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-459121",
@@ -3673,7 +3673,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-901617",
@@ -3721,7 +3721,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437683",
@@ -3769,7 +3769,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-339772",
@@ -3817,7 +3817,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437684",
@@ -3865,7 +3865,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437310",
@@ -3913,7 +3913,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437313",
@@ -3961,7 +3961,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437312",
@@ -4009,7 +4009,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437311",
@@ -4057,7 +4057,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437302",
@@ -4105,7 +4105,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-437317",
@@ -4153,7 +4153,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-438738",
@@ -4201,7 +4201,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-12152",
@@ -4249,7 +4249,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-12066",
@@ -4297,7 +4297,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-12162",
@@ -4345,7 +4345,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-12297",
@@ -4393,7 +4393,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-12042",
@@ -4441,7 +4441,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-12116",
@@ -4489,7 +4489,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-12036",
@@ -4537,7 +4537,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435866",
@@ -4585,7 +4585,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435883",
@@ -4633,7 +4633,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435882",
@@ -4681,7 +4681,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435868",
@@ -4729,7 +4729,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435878",
@@ -4777,7 +4777,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435872",
@@ -4825,7 +4825,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   },
   {
    "id": "met-435873",
@@ -4873,7 +4873,7 @@
      ]
     }
    ],
-   "license": "CC0 1.0 (Met Open Access, isPublicDomain true)"
+   "license": "Public domain (CC0 open access)"
   }
  ]
 }

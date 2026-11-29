@@ -8,6 +8,7 @@ Picture plan for the 🎨 Art a Day Grok Bot template by Omega Games, part of th
 curl -sO https://raw.githubusercontent.com/Play-Omega-Games/art-a-day/main/plans/art-a-day.json
 python3 scripts/build.py --fetch
 python3 tests/test_plan.py
+python3 tests/test_skills.py   # needs the skills/ folder beside the plan; skips without it
 python3 scripts/check_standards.py
 python3 scripts/check_links.py
 ```
